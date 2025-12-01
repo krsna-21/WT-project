@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Register - Event Manager</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+  <button id="themeToggle" class="theme-toggle">
+    <span id="themeIcon">🌙</span>
+  </button>
+  <header class="text-center py-4">
+    <div class="d-flex justify-content-center align-items-center">
+      <img src="data:image/png;base64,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" alt="Event Manager Logo" class="logo-img">
+      <h1 class="website-title ms-3 mb-0">Event Manager</h1>
+    </div>
+  </header>
+  <main class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <div class="card-body">
+            <h4 class="card-title mb-3">Create an account</h4>
+            <form id="registerForm" novalidate>
+              <div class="mb-3">
+                <label class="form-label">Username</label>
+                <input id="regUsername" class="form-control" required minlength="3" />
+                <div class="invalid-feedback">Choose a username (min 3 characters).</div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Email</label>
+                <input id="regEmail" type="email" class="form-control" required />
+                <div class="invalid-feedback">Provide a valid email address.</div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input id="regPassword" type="password" class="form-control" required minlength="6" />
+                <div class="invalid-feedback">Password must be at least 6 characters.</div>
+              </div>
+
+              <div class="mb-3">
+                <label class="form-label">Confirm Password</label>
+                <input id="regPassword2" type="password" class="form-control" required />
+                <div class="invalid-feedback">Passwords must match.</div>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center">
+                <a href="login.html">Already have an account? Login</a>
+                <button class="btn btn-primary" type="submit">Register</button>
+              </div>
+
+              <div id="regAlert" class="mt-3" style="display:none;"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <script src="auth.js"></script>
+  <script>
+    // Check if user is already logged in
+    if (getCurrentUser()) {
+      window.location.href = 'index.html';
+    }
+    const form = document.getElementById('registerForm');
+    const username = document.getElementById('regUsername');
+    const email = document.getElementById('regEmail');
+    const pass = document.getElementById('regPassword');
+    const pass2 = document.getElementById('regPassword2');
+    const alertBox = document.getElementById('regAlert');
+
+    function showAlert(msg, type='danger') {
+      alertBox.style.display = '';
+      alertBox.className = `alert alert-${type}`;
+      alertBox.textContent = msg;
+    }
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      // simple client-side validation
+      let ok = true;
+      [username,email,pass,pass2].forEach(el => el.classList.remove('is-invalid'));
+      if (!username.value || username.value.trim().length < 3) { username.classList.add('is-invalid'); ok=false; }
+      if (!/^\S+@\S+\.\S+$/.test(email.value)) { email.classList.add('is-invalid'); ok=false; }
+      if (!pass.value || pass.value.length < 6) { pass.classList.add('is-invalid'); ok=false; }
+      if (pass.value !== pass2.value) { pass2.classList.add('is-invalid'); ok=false; }
+
+      if (!ok) return;
+
+      const res = window.auth.registerUser({ username: username.value, email: email.value, password: pass.value });
+      if (!res.ok) {
+        showAlert(res.error, 'danger');
+        return;
+      }
+      // success - redirect to next param or index
+      showAlert('Registered successfully! Redirecting...', 'success');
+      const params = new URLSearchParams(window.location.search);
+      const next = params.get('next') ? decodeURIComponent(params.get('next')) : 'index.html';
+      setTimeout(() => window.location.href = next, 900);
+    });
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="theme-toggle.js"></script>
+</body>
+</html>

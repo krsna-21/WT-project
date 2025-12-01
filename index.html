@@ -1,0 +1,257 @@
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Eventify — Manage and Host Amazing Events</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <button id="themeToggle" class="theme-toggle">
+    <span id="themeIcon">🌙</span>
+  </button>
+ <nav class="navbar navbar-expand-lg navbar-dark bg-gradient shadow-sm">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <!-- Inline logo -->
+      <img src="data:image/png;base64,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" alt="Eventify logo" width="34" height="34" class="me-2">
+
+        <defs>
+          <linearGradient id="eventifyGradient" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#7b61ff"/>
+            <stop offset="100%" stop-color="#00d4ff"/>
+          </linearGradient>
+        </defs>
+        <circle cx="12" cy="12" r="10" fill="url(#eventifyGradient)" opacity="0.15"/>
+        <path d="M6 10.5A6 6 0 0 1 18 10.5C18 14.09 12 21 12 21S6 14.09 6 10.5Z" fill="url(#eventifyGradient)"/>
+        <circle cx="12" cy="9" r="2.5" fill="#fff"/>
+      </svg>
+      <span class="brand-text">Eventify</span>
+    </a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Events</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="help.html">Help</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <!-- Admin link (visible only to admin users) -->
+        <li id="navAdminItem" class="nav-item" style="display:none;"><a class="nav-link" href="admin.html">Admin</a></li>
+      </ul>
+
+      <div class="d-flex align-items-center me-3 search-wrap">
+        <input id="searchInput" class="form-control form-control-sm search-input" type="search" placeholder="Search events...">
+      </div>
+
+      <div class="d-flex align-items-center gap-2">
+        <button title="Toggle theme" id="themeToggle" class="btn btn-outline-light btn-sm icon-btn">
+          <span id="themeIcon">🌙</span>
+        </button>
+
+        <!-- Auth area -->
+        <div id="authArea" class="d-flex align-items-center">
+          <div id="auth-guest" class="d-flex" style="gap:.5rem;">
+            <a href="login.html" class="btn btn-outline-light btn-sm">Login</a>
+            <a href="register.html" class="btn btn-light btn-sm">Register</a>
+          </div>
+
+          <div id="auth-user" class="dropdown" style="display:none;">
+            <button class="btn btn-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+              <span id="userDisplay">User</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="profile.html">Profile</a></li>
+              <li><a class="dropdown-item" href="#" id="myEventsLink">My Events</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item text-danger" href="#" id="logoutBtn">Logout</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+
+
+  <main class="container my-4">
+    <div class="row mb-3">
+      <div class="col-md-8">
+        <div class="d-flex gap-3 align-items-center">
+          <button id="btnAdd" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#eventModal">
+            <i class="fas fa-plus"></i> Create Event
+          </button>
+          <div class="input-group">
+            <label class="input-group-text" for="filterDate">Filter</label>
+            <select id="filterDate" class="form-select">
+              <option value="all">All dates</option>
+              <option value="upcoming">Upcoming</option>
+              <option value="past">Past</option>
+            </select>
+            <select id="sortBy" class="form-select" style="max-width:220px;">
+              <option value="dateAsc">Date ↑</option>
+              <option value="dateDesc">Date ↓</option>
+              <option value="nameAsc">Name A–Z</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4 text-end">
+        <small id="storageInfo" class="text-muted"></small>
+      </div>
+    </div>
+
+    <div class="table-responsive">
+      <table id="eventsTable" class="table table-striped table-hover align-middle">
+        <thead class="table-light">
+          <tr>
+            <th>Name</th>
+            <th>Date & Time</th>
+            <th>Venue</th>
+            <th>Capacity</th>
+            <th>Organizer</th>
+            <th class="text-end">Actions</th>
+          </tr>
+        </thead>
+        <tbody id="eventsTbody">
+          <!-- Rows injected by JS -->
+        </tbody>
+      </table>
+    </div>
+
+    <div id="noEvents" class="text-center text-muted mt-4" style="display:none;">
+      No events found. Click <strong>+ Add Event</strong> to create one.
+    </div>
+  </main>
+
+  <!-- Event Modal (Add / Edit) -->
+  <div class="modal fade" id="eventModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+      <form id="eventForm" class="modal-content needs-validation" novalidate>
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalTitle">Add Event</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <!-- hidden, used when editing -->
+          <input type="hidden" id="eventId" />
+
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="eventName" class="form-label">Event Name</label>
+              <input id="eventName" class="form-control" type="text" required minlength="2" />
+              <div class="invalid-feedback">Please enter event name (min 2 characters).</div>
+            </div>
+
+            <div class="col-md-6">
+              <label for="organizerEmail" class="form-label">Organizer Email</label>
+              <input id="organizerEmail" class="form-control" type="email" required />
+              <div class="invalid-feedback">Please enter a valid email.</div>
+            </div>
+
+            <div class="col-md-4">
+              <label for="eventDate" class="form-label">Date</label>
+              <input id="eventDate" class="form-control" type="date" required />
+              <div class="invalid-feedback">Please choose a date (today or later).</div>
+            </div>
+
+            <div class="col-md-4">
+              <label for="eventTime" class="form-label">Time</label>
+              <input id="eventTime" class="form-control" type="time" required />
+              <div class="invalid-feedback">Please choose a time.</div>
+            </div>
+
+            <div class="col-md-4">
+              <label for="capacity" class="form-label">Capacity</label>
+              <input id="capacity" class="form-control" type="number" min="1" required />
+              <div class="invalid-feedback">Enter a positive number for capacity.</div>
+            </div>
+
+            <div class="col-12">
+              <label for="venue" class="form-label">Venue</label>
+              <input id="venue" class="form-control" type="text" required />
+              <div class="invalid-feedback">Please enter a venue.</div>
+            </div>
+
+            <div class="col-12">
+              <label for="description" class="form-label">Description (optional)</label>
+              <textarea id="description" class="form-control" rows="3" maxlength="500"></textarea>
+              <div class="form-text">Max 500 characters.</div>
+            </div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button id="deleteBtn" type="button" class="btn btn-danger me-auto" style="display:none;">Delete</button>
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+          <button id="saveBtn" type="submit" class="btn btn-primary">Save event</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+
+
+
+      <!-- Footer -->
+      <footer class="site-footer py-5 mt-5">
+        <div class="container">
+          <div class="row">
+            <div class="col-md-4 mb-3">
+              <h5 class="text-violet">Eventify</h5>
+              <p class="text-muted small">Find and host events that bring people together. Built with ❤️.</p>
+            </div>
+
+            <div class="col-md-3 mb-3">
+              <h6>Quick Links</h6>
+              <ul class="list-unstyled">
+                <li><a href="index.html">Events</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="help.html">Help</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+
+            <div class="col-md-3 mb-3">
+              <h6>Contact</h6>
+              <p class="small text-muted mb-1">hello@example.com</p>
+              <p class="small text-muted">+1 (555) 123-4567</p>
+            </div>
+
+            <div class="col-md-2 mb-3 text-md-end">
+              <h6>Follow</h6>
+              <div class="social-links mt-2">
+                <a href="#" class="me-2 text-violet"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="me-2 text-violet"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="me-2 text-violet"><i class="fab fa-instagram"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="row mt-3">
+            <div class="col-12 text-center small text-muted">© <span id="footerYear"></span> Eventify — All rights reserved.</div>
+          </div>
+        </div>
+      </footer>
+
+      <script>/* footer year */ try { document.getElementById('footerYear').textContent = new Date().getFullYear(); } catch(e) {}</script>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="auth.js"></script>
+  <script src="theme-toggle.js"></script>
+  <script src="scripts.js"></script>
+  <script>
+    // Apply auth state immediately when page loads
+    document.addEventListener('DOMContentLoaded', () => {
+      authApplyUIState();
+    });
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>User Profile — Eventify</title>
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <button id="themeToggle" class="theme-toggle">
+    <span id="themeIcon">🌙</span>
+  </button>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-gradient shadow-sm">
+    <div class="container-fluid">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="data:image/png;base64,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" alt="Eventify logo" width="34" height="34" class="me-2">
+        <span class="brand-text">Eventify</span>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Events</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="help.html">Help</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li id="navAdminItem" class="nav-item" style="display:none;"><a class="nav-link" href="admin.html">Admin</a></li>
+        </ul>
+
+        <div class="d-flex align-items-center gap-2">
+          <button title="Toggle theme" id="themeToggle" class="btn btn-outline-light btn-sm icon-btn">
+            <span id="themeIcon">🌙</span>
+          </button>
+
+          <div id="authArea" class="d-flex align-items-center">
+            <div id="auth-guest" class="d-flex" style="gap:.5rem;">
+              <a href="login.html" class="btn btn-outline-light btn-sm">Login</a>
+              <a href="register.html" class="btn btn-light btn-sm">Register</a>
+            </div>
+
+            <div id="auth-user" class="dropdown" style="display:none;">
+              <button class="btn btn-light btn-sm dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+                <span id="userDisplay">User</span>
+              </button>
+              <ul class="dropdown-menu dropdown-menu-end">
+                <li><a class="dropdown-item" href="profile.html">Profile</a></li>
+                <li><a class="dropdown-item" href="#" id="myEventsLink">My Events</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item text-danger" href="#" id="logoutBtn">Logout</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container my-5">
+    <div class="row">
+      <div class="col-md-8 mx-auto">
+        <div class="card shadow">
+          <div class="card-header bg-gradient">
+            <h4 class="mb-0">
+              <i class="fas fa-user-circle me-2"></i>User Profile
+            </h4>
+          </div>
+          <div class="card-body">
+            <!-- Display Mode -->
+            <div id="profileDisplay">
+              <div class="profile-info mb-4">
+                <div class="row mb-3">
+                  <div class="col-md-6">
+                    <label class="form-label text-muted"><small>Username</small></label>
+                    <p class="fs-6"><strong id="displayUsername">-</strong></p>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label text-muted"><small>Email</small></label>
+                    <p class="fs-6"><strong id="displayEmail">-</strong></p>
+                  </div>
+                </div>
+
+                <div class="row mb-3">
+                  <div class="col-md-6">
+                    <label class="form-label text-muted"><small>Account Status</small></label>
+                    <p class="fs-6">
+                      <span id="displayStatus" class="badge bg-success">Active</span>
+                    </p>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label text-muted"><small>Member Since</small></label>
+                    <p class="fs-6"><strong id="displayJoined">-</strong></p>
+                  </div>
+                </div>
+
+                <hr>
+
+                <div class="row mb-3">
+                  <div class="col-md-6">
+                    <label class="form-label text-muted"><small>Admin Status</small></label>
+                    <p class="fs-6">
+                      <span id="displayAdminStatus" class="badge bg-secondary">Regular User</span>
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="d-flex gap-2">
+                <button id="editProfileBtn" class="btn btn-primary">
+                  <i class="fas fa-edit me-2"></i>Edit Profile
+                </button>
+                <button id="changePasswordBtn" class="btn btn-outline-secondary">
+                  <i class="fas fa-key me-2"></i>Change Password
+                </button>
+                <button id="deleteAccountBtn" class="btn btn-outline-danger">
+                  <i class="fas fa-trash me-2"></i>Delete Account
+                </button>
+              </div>
+            </div>
+
+            <!-- Edit Mode -->
+            <div id="profileEdit" style="display:none;">
+              <form id="editProfileForm" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label for="editUsername" class="form-label">Username</label>
+                    <input id="editUsername" class="form-control" type="text" required minlength="3" />
+                    <small class="form-text text-muted">Username cannot be changed</small>
+                  </div>
+
+                  <div class="col-md-6">
+                    <label for="editEmail" class="form-label">Email</label>
+                    <input id="editEmail" class="form-control" type="email" required />
+                    <div class="invalid-feedback">Please enter a valid email.</div>
+                  </div>
+                </div>
+
+                <div class="d-flex gap-2 mt-4">
+                  <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-save me-2"></i>Save Changes
+                  </button>
+                  <button type="button" id="cancelEditBtn" class="btn btn-secondary">Cancel</button>
+                </div>
+              </form>
+            </div>
+
+            <!-- Change Password Modal -->
+            <div id="changePasswordModal" class="modal fade" tabindex="-1" aria-hidden="true">
+              <div class="modal-dialog">
+                <form id="changePasswordForm" class="modal-content needs-validation" novalidate>
+                  <div class="modal-header">
+                    <h5 class="modal-title">Change Password</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                  </div>
+                  <div class="modal-body">
+                    <div class="mb-3">
+                      <label for="currentPassword" class="form-label">Current Password</label>
+                      <input id="currentPassword" class="form-control" type="password" required />
+                      <div class="invalid-feedback">Please enter your current password.</div>
+                    </div>
+                    <div class="mb-3">
+                      <label for="newPassword" class="form-label">New Password</label>
+                      <input id="newPassword" class="form-control" type="password" required minlength="6" />
+                      <small class="form-text text-muted">At least 6 characters</small>
+                      <div class="invalid-feedback">Password must be at least 6 characters.</div>
+                    </div>
+                    <div class="mb-3">
+                      <label for="confirmPassword" class="form-label">Confirm Password</label>
+                      <input id="confirmPassword" class="form-control" type="password" required />
+                      <div class="invalid-feedback">Passwords do not match.</div>
+                    </div>
+                  </div>
+                  <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-primary">Update Password</button>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer py-5 mt-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <h5 class="text-violet">Eventify</h5>
+          <p class="text-muted small">Find and host events that bring people together. Built with ❤️.</p>
+        </div>
+        <div class="col-md-3 mb-3">
+          <h6>Quick Links</h6>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Events</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="help.html">Help</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-md-3 mb-3">
+          <h6>Contact</h6>
+          <p class="small text-muted mb-1">hello@example.com</p>
+          <p class="small text-muted">+1 (555) 123-4567</p>
+        </div>
+        <div class="col-md-2 mb-3 text-md-end">
+          <h6>Follow</h6>
+          <div class="social-links mt-2">
+            <a href="#" class="me-2 text-violet"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="me-2 text-violet"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="me-2 text-violet"><i class="fab fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="row mt-3">
+        <div class="col-12 text-center small text-muted">© <span id="footerYear"></span> Eventify — All rights reserved.</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>/* footer year */ try { document.getElementById('footerYear').textContent = new Date().getFullYear(); } catch(e) {}</script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="auth.js"></script>
+  <script src="theme-toggle.js"></script>
+  <script src="profile.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      authApplyUIState();
+    });
+  </script>
+</body>
+</html>
